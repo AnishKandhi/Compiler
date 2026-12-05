@@ -1,0 +1,46 @@
+# Compiled binaries & build directories
+build/
+bin/
+out/
+dist/
+*.exe
+*.out
+*.app
+
+# C / C++ object & debug files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.pdb
+*.dSYM/
+CMakeFiles/
+CMakeCache.txt
+
+# Rust (if applicable)
+target/
+
+# Go (if applicable)
+*.test
+*.prof
+
+# Python (if applicable)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Custom bytecode output files (adjust extension if your VM generates files)
+*.bc
+*.bytecode
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
